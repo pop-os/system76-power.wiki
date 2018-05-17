@@ -8,19 +8,19 @@ When switching to Battery Life, dim the display backlight a bit and turn off the
 
 Switching to Battery Life should always dim to the same level, though, because that's a HUGE aspect of power draw. 
 
-Should be automatically selected when the battery is low. 
+[Should be automatically selected when the battery is low.](https://github.com/pop-os/system76-power/issues/9)
 
 ## Balanced
 
 Balanced should not modify backlight settings at all, but should turn the processor tuning back to default. 
 
-Should be automatically selected when disconnecting from power, unless the battery is still low.
+[Should be automatically selected when disconnecting from power](https://github.com/pop-os/system76-power/issues/21), unless the battery is still low.
 
 ## High Performance
 
 High Performance should not modify backlight settings at all, but should turn the processor tuning to the high performance mode. 
 
-Should be automatically selected when connecting to power.
+[Should be automatically selected when connecting to power.](https://github.com/pop-os/system76-power/issues/8)
 
 # Changing Backlight
 
