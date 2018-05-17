@@ -4,15 +4,23 @@ When the machine boots up, we should use the Balanced profile by default (again,
 
 ## Battery Life
 
-When switching to Battery Life, dim things a bit by default but allow the user to raise them back up. Switching to Battery Life should always dim to the same level, though, because that's a HUGE aspect of power draw. This should be automatically selected when the battery is low. 
+When switching to Battery Life, dim the display backlight a bit and turn off the keyboard backlight by default, but allow the user to raise them back up. Switch to a more conservative processor profile.
+
+Switching to Battery Life should always dim to the same level, though, because that's a HUGE aspect of power draw. 
+
+Should be automatically selected when the battery is low. 
 
 ## Balanced
 
-Balanced should not modify backlight settings at all, but should turn the processor tuning back to default. This should be automatically selected when disconnecting from power, unless the battery is still low.
+Balanced should not modify backlight settings at all, but should turn the processor tuning back to default. 
+
+Should be automatically selected when disconnecting from power, unless the battery is still low.
 
 ## High Performance
 
-High Performance should not modify backlight settings at all, but should turn the processor tuning to the high performance mode. This should also automatically be selected when connecting to power.
+High Performance should not modify backlight settings at all, but should turn the processor tuning to the high performance mode. 
+
+Should be automatically selected when connecting to power.
 
 # Changing Backlight
 
