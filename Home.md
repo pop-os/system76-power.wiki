@@ -4,7 +4,7 @@ When the machine boots up, we should use the Balanced profile by default (unless
 
 ## Battery Life
 
-When switching to Battery Life, dim the display backlight a bit and turn off the keyboard backlight by default, but allow the user to raise them back up. Switch to a more conservative processor profile.
+When switching to Battery Life, dim the display backlight a bit (~50% of the current level, with a sane bottom threshold like 10%) and turn off the keyboard backlight by default, but allow the user to raise them back up. Switch to a more conservative processor profile.
 
 Switching to Battery Life should always dim to the same level, though, because that's a HUGE aspect of power draw. 
 
