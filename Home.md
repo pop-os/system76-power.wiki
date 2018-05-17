@@ -6,7 +6,11 @@ When the machine boots up, we should use the Balanced profile by default (unless
 
 When switching to Battery Life, dim the display backlight a bit (~50% of the current level, with a sane bottom threshold like 10%) and turn off the keyboard backlight by default, but allow the user to raise them back up. Switch to a more conservative processor profile.
 
-Switching to Battery Life should always dim to the same level, though, because that's a HUGE aspect of power draw. 
+Switching to Battery Life should dim by a relative amount (instead of to a set value) because:
+
+1. It will almost always reduce the backlight, which is a HUGE aspect of power draw,
+2. It communicates to the user that, "hey, turning this down a little will go a long way",
+3. It best respects the user's preference and current environment. If they have it at 100% due to being in the sunlight, 10% brightness is useless. But 50% will save a lot of power while also being more visible.
 
 [Should be automatically selected when the battery is low.](https://github.com/pop-os/system76-power/issues/9)
 
