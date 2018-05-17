@@ -1,4 +1,4 @@
-When the machine boots up, we should use the Balanced profile by default (again, unless the battery is low); we don't want a case where someone used High Performance mode the other day, turns their computer back on and loses their battery life. Or conversely where they turn their computer on and it feels super slow because they don't realize Battery Saver is on. 
+When the machine boots up, we should use the Balanced profile by default (unless the battery is low); we don't want a case where someone used High Performance mode the other day, turns their computer back on and loses their battery life. Or conversely where they turn their computer on and it feels super slow because they don't realize Battery Saver is on. 
 
 # Profiles
 
