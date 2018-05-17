@@ -30,4 +30,6 @@ High Performance should not modify backlight settings at all, but should turn th
 
 The only time we should be touching the backlight is to bring it down to a more power efficient level when we switch into Battery Saver mode.
 
-We shouldn't try to be smart about restoring backlight settings or anything. We don't know if the context has changed from when they last used the other profile, so changing the backlight would end up feeling unpredicatable in a lot of cases. We should never turn the backlight up automatically—if they needed a brighter screen in that environment, they can always turn it up. Then we don't want to change it on them again, because they've likely already adjusted as needed.
+We shouldn't try to be smart about restoring backlight settings or anything—we don't know if the context has changed from when they last used the other profile, so changing the backlight would end up feeling unpredicatable in a lot of cases. Instead, we should always be relative to the current state, because it's the best signal we have regarding the user's preference _in the current context_ without having an ambient light sensor.
+
+We should never turn the backlight up automatically—if they needed a brighter screen in that environment, they can always turn it up. Then we don't want to change it on them again, because they've likely already adjusted as needed.
